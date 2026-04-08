@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "src\\EA.Api.PO\\EA.Api.PO.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "src\\EA.Gateway.PO\\EA.Gateway.PO.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

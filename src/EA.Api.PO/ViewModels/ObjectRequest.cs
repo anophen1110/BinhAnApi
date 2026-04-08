@@ -1,0 +1,134 @@
+﻿using EA.Application.PO.DTOs;
+using EA.Domain.PO.Models;
+using System.Data.SqlTypes;
+
+namespace EA.Api.PO.ViewModels
+{
+  public class ObjectRequest
+    {
+        public Guid? Id { get; set; }
+        public int? Scope { get; set; }
+        public int? Type { get; set; }
+        public bool? IsVendor { get; set; }
+        public bool? IsEmployee { get; set; }
+        public bool? IsCustomer { get; set; }
+        public string? Image { get; set; }
+        public string? Code { get; set; }
+        public string? ShortName { get; set; }
+        public string? Name { get; set; }
+        public string? Phone { get; set; }
+        public string? Email { get; set; }
+        public string? Fax { get; set; }
+        public string? Country { get; set; }
+        public string? Province { get; set; }
+        public string? District { get; set; }
+        public string? Ward { get; set; }
+        public string? Address { get; set; }
+        /// <summary>
+        /// Mã bưu chính
+        /// </summary>
+        public string? ZipCode { get; set; }
+        public string? Website { get; set; }
+        public string? TaxCode { get; set; }
+        public string? BusinessSector { get; set; }
+        public string? CompanySize { get; set; }
+        public decimal? Capital { get; set; }
+        /// <summary>
+        /// Ngày thành lập. Chỉ hiển thị khi Type = 1
+        /// </summary>
+        public DateTime? EstablishedDate { get; set; }
+        public string? Tags { get; set; }
+        /// <summary>
+        /// Trạng thái: 1-Sử dụng, 0-Không sử dụng
+        /// </summary>
+        public int? Status { get; set; }
+        public Guid? GroupVendorId { get; set; }
+        public string? GroupVendorName { get; set; }
+        public Guid? GroupEmployeeId { get; set; }
+        public string? GroupEmployeeName { get; set; }
+        public string? GroupEmployee { get; set; }
+        public string? Note { get; set; }
+        /// <summary>
+        /// Giới tính. 0-Nam, 1-Nữ, 2-Khác. Chỉ hiện thị khi Type = 0
+        /// </summary>
+        public int? Gender { get; set; }
+        public int? Year { get; set; }
+        public int? Month { get; set; }
+        public int? Day { get; set; }
+        /// <summary>
+        /// Số CMT/CCCD.  Chỉ hiện thị khi Type = 0
+        /// </summary>
+        public string? IdNumber { get; set; }
+        /// <summary>
+        /// Ngày cấp CMT/CCCD.  Chỉ hiện thị khi Type = 0
+        /// </summary>
+        public DateTime? DateOfIssuanceId { get; set; }
+        /// <summary>
+        /// Nơi cấp CMT/CCCD.  Chỉ hiện thị khi Type = 0
+        /// </summary>
+        public string? PlaceOfIssuanceId { get; set; }
+        /// <summary>
+        /// Công nợ
+        /// </summary>
+        public decimal? Debt { get; set; }
+        /// <summary>
+        /// Hạn mức công nợ
+        /// </summary>
+        public decimal? DebtLimit { get; set; }
+        /// <summary>
+        /// Tiền tệ chính
+        /// </summary>
+        public string? CurrencyCode { get; set; }
+        /// <summary>
+        /// Tiền tệ chính
+        /// </summary>
+        public string? CurrencyName { get; set; }
+        public Guid? AccountId { get; set; }
+        public string? AccountEmail { get; set; }
+        public string? AccountName { get; set; }
+        public Guid? PaymentTermId { get; set; }
+        public string? PaymentTermName { get; set; }
+        public string? ModuleCode { get; set; }
+        public bool? IsAuto { get; set; }
+        public Guid? OrganizationId { get; set; }
+        public Guid? DeliveryConditionId { get; set; }
+        public Guid? PurchaseEmployeeId { get; set; }
+        public string? PurchaseEmployeeCode { get; set; }
+        public string? PurchaseEmployeeName { get; set; }
+        public string? MainService { get; set; }
+        public DateTime? DeliveryDate { get; set; }
+        public string? DeliveryDateText { get; set; }
+        public bool? IsManufacture { get; set; }
+        public bool? IsCustomsAgency { get; set; }
+        public bool? IsAgency { get; set; }
+        public string? File { get; set; }
+        public string? OldCustomerCode { get; set; }
+        public List<ObjectWorkProcessDto>? ListWorkProcess { get; set; }
+    }
+    public class AddObjectRequest : ObjectRequest
+    {
+        public List<AddGroupEmployeeMappingRequest>? Groups { get; set; }
+        public List<AddObjectAddressRequest>? ListAddress { get; set; }
+        public List<AddObjectContactRequest>? ListContact { get; set; }
+        public List<AddObjectBankRequest>? ListBank { get; set; }
+        public List<ObjectWorkProcessDto>? ListWorkProcess { get; set; }
+    }
+
+    public class EditObjectRequest : AddObjectRequest
+    {
+        public string Id { get; set; }
+        public List<EditObjectAddressRequest>? ListAddress { get; set; }
+        public List<EditObjectContactRequest>? ListContact { get; set; }
+        public List<EditObjectBankRequest>? ListBank { get; set; }
+        public List<IdRequest>? ListDeleteAddress { get; set; }
+        public List<IdRequest>? ListDeleteContactInfo { get; set; }
+        public List<IdRequest>? ListDeleteBank { get; set; }
+        public List<EditGroupEmployeeMappingRequest>? Groups { get; set; }
+    }
+
+    public class ObjectPagingRequest : FilterQuery
+    {
+        public Guid? GroupId { get; set; }
+    }
+
+}

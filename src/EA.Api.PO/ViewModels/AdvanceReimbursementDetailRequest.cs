@@ -1,0 +1,103 @@
+namespace EA.Api.PO.ViewModels
+{
+    public class AddAdvanceReimbursementDetailRequest
+    {
+        
+        public Guid? AdvanceRequestId { get; set; }
+
+        public string? AdvanceRequestCode { get; set; }
+
+        public Guid? AdvanceRequestDetailId { get; set; }
+
+        public Guid? VendorId { get; set; }
+
+        public string? VendorCode { get; set; }
+
+        public string? VendorName { get; set; }
+
+        public Guid? BankId { get; set; }
+
+        public string? BankCode { get; set; }
+
+        public string? BankName { get; set; }
+
+        public string? AccountNumber { get; set; }
+
+        public string? AccountName { get; set; }
+
+        public Guid? PaymentMethodId { get; set; }
+
+        public string? PaymentMethodName { get; set; }
+
+        public string? PurchaseOrderCode { get; set; }
+
+        public string? InvoiceNumber { get; set; }
+
+        public DateTime? InvoiceDate { get; set; }
+
+        public string? Description { get; set; }
+
+        public decimal? AmountAdvance { get; set; }
+
+        public decimal? Amount { get; set; }
+
+        public decimal? AmountVariance { get; set; }
+
+        public string? Note { get; set; }
+
+        public Guid? CreatedBy { get; set; }
+
+        public DateTime? CreatedDate { get; set; }
+
+        public string? CreatedByName { get; set; }
+
+        public Guid? UpdatedBy { get; set; }
+
+        public DateTime? UpdatedDate { get; set; }
+
+        public string? UpdatedByName { get; set; }
+
+        /// <summary>
+        /// Lý do chọn NCC
+        /// </summary>
+        public string? TextField1 { get; set; }
+
+        public string? TextField2 { get; set; }
+
+        public string? TextField3 { get; set; }
+
+        public string? TextField4 { get; set; }
+
+        public string? TextField5 { get; set; }
+
+        public string? TextField6 { get; set; }
+
+        public string? TextField7 { get; set; }
+
+        public string? TextField8 { get; set; }
+
+        public string? TextField9 { get; set; }
+
+        public string? TextField10 { get; set; }
+
+        public decimal? DecimalField1 { get; set; }
+
+        public decimal? DecimalField2 { get; set; }
+
+        public decimal? DecimalField3 { get; set; }
+
+        public decimal? DecimalField4 { get; set; }
+
+        public decimal? DecimalField5 { get; set; }
+
+        public int? IntField1 { get; set; }
+
+        public int? IntField2 { get; set; }
+
+        public int? IntField3 { get; set; }
+    }
+    public class EditAdvanceReimbursementDetailRequest : AddAdvanceReimbursementDetailRequest
+    {
+        public Guid? Id { get; set; }
+    }
+}
